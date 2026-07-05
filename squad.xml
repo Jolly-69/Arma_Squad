@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!DOCTYPE squad SYSTEM "squad.dtd">
+<?xml-stylesheet href="squad.xsl" type="text/xsl"?>
+<squad nick="U/A">
+    <name>Ultima Ratio</name>
+    <email>N/A</email>
+    <web>N/A</web>
+    <picture>Logo.paa</picture>
+    <title>Ultima Ratio</title>
+    <member id="76561198106895910" nick="Jolly">
+        <name>Jolly</name>
+        <email>N/A</email>
+        <icq>N/A</icq>
+        <remark>N/A</remark>
+    </member>
+</squad>
